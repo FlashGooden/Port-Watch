@@ -46,15 +46,22 @@ and native UI are planned. There is no executable to start or server to register
 ## Verify offline
 
 For every code change, run these checks from the repository root using the
-existing toolchain. Formatting requires rustfmt.
+existing toolchain. Follow the
+[formatting and lint policy](README.md#formatting-and-lint-policy).
 
 ```sh
 rustc --version
 cargo --version
+cargo fmt --version
+cargo clippy --version
 cargo fmt --all --check
 cargo check --offline --workspace --all-targets
+cargo clippy --offline --workspace --all-targets -- -D warnings
 cargo test --offline --workspace
 ```
+
+When changing formatting or lint rules, also run `sh scripts/test-rust-checks.sh`.
+Keep automatic fixes out of verification commands.
 
 The empty scaffold has zero tests. A successful test run at this stage only
 verifies the harness. Keep the generated `Cargo.lock` under version control.

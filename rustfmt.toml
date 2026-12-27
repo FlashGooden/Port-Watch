@@ -1,0 +1,2 @@
+# Match Cargo's edition when an editor invokes rustfmt directly.
+edition = "2024"
