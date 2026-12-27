@@ -24,8 +24,8 @@ The library uses Rust 2024 and has no third-party dependencies. On macOS,
 building the test harness also requires a working system linker.
 
 Run these checks from the repository root, locally or in CI. Each command
-must succeed. If a tool is missing, report the command and error and mark
-the check incomplete. Do not install tools or silently skip a check.
+must succeed. If a tool is missing, report the command and error. Rerun the
+incomplete check with a toolchain that includes the missing component.
 
 ```sh
 rustc --version

@@ -5,8 +5,19 @@ set -eu
 work=$(mktemp -d "${TMPDIR:-/tmp}/portwatch-checks.XXXXXXXX")
 work=$(cd "$work" && pwd -P)
 trap 'rm -rf "$work"' EXIT
-cp Cargo.toml Cargo.lock rustfmt.toml "$work/"
+cp rustfmt.toml "$work/"
 cd "$work"
+# Keep the fixture independent of PortWatch's workspace members and path dependencies.
+cat >Cargo.toml <<'TOML'
+[package]
+name = "portwatch-checks"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+
+[workspace]
+TOML
 mkdir src
 
 lint_fixture() {
