@@ -35,3 +35,25 @@ The test command checks that the test harness builds. Expect zero tests
 until the library has behavior to exercise.
 
 With rustfmt already available, check formatting with `cargo fmt --all --check`.
+
+## Issue triage and review
+
+Choose a [feature, bug or task template](.github/ISSUE_TEMPLATE) and confirm
+the issue is on the [Port-Watch Feature Board](https://github.com/users/FlashGooden/projects/3/views/1)
+before starting work. Keep the title prefix. Features use `enhancement`, bugs
+use `bug`, and tasks use `[Task]` without a dedicated label.
+
+| Status | When to use it |
+| --- | --- |
+| **Todo** | Keep backlog items here. Work is ready when scope, acceptance criteria and the PR plan are clear and prerequisites have merged. |
+| **In Progress** | Use during implementation, draft PRs and human review. Keep the issue open if a PR closes without merging or work remains. |
+| **Done** | Close the issue and mark it Done once a human maintainer has approved and merged every required PR and all acceptance criteria pass. |
+
+Record the plan in the issue or a linked design. If blocked, name the blocker
+and what will unblock the work. Follow [AGENTS.md](AGENTS.md) for PR sizing
+and offline checks.
+
+Use a plain issue reference such as `Refs #123` in the
+[PR description](.github/pull_request_template.md). Avoid closing keywords
+in PRs and commits, and leave auto-merge off. Record the tested commit, check
+results and gaps for the human reviewer.
