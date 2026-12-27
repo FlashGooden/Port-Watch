@@ -10,6 +10,8 @@ labels: enhancement
 As a …, I want to … so I can …
 
 - **What gets in the way today?** …
+- **Assumptions and evidence** Give up to three, with evidence or counterexamples.
+- **Recommendation** Proceed, narrow, reframe or defer. Why?
 - **In scope** …
 - **Out of scope** …
 - **Design links and dependencies** …
@@ -22,8 +24,14 @@ As a …, I want to … so I can …
 
 ## Verification
 
-Which tests or manual checks demonstrate each outcome?
-Include errors and permission boundaries. Use synthetic process and socket data.
+<!-- Use one table per delivery slice or link the existing one. -->
+Include errors and permission boundaries. Use only synthetic process and socket data.
+
+| Criterion | Observable result | Named check | Failure it catches | Evidence and revision | Status |
+| --- | --- | --- | --- | --- | --- |
+| … | … | … | … | … | Planned |
+
+**Proposed checks outside approved scope** …
 
 ## Pull request plan
 
