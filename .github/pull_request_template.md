@@ -21,9 +21,13 @@ Use synthetic data and omit private telemetry. -->
 | --- | --- |
 | `rustc --version` | |
 | `cargo --version` | |
+| `cargo fmt --version` | |
+| `cargo clippy --version` | |
 | `cargo fmt --all --check` | |
 | `cargo check --offline --workspace --all-targets` | |
+| `cargo clippy --offline --workspace --all-targets -- -D warnings` | |
 | `cargo test --offline --workspace` | |
+| `sh scripts/test-rust-checks.sh` for formatting or lint rule changes | |
 | Issue acceptance checks | |
 
 <!-- Keep the following fields for fixes and test-first changes. -->
