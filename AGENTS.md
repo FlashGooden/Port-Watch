@@ -67,6 +67,11 @@ reason. Dependency or setup errors and runs with zero tests establish neither
 RED nor correct behavior. If a characterization test already passes, record
 that result. Never manufacture RED.
 
+If the API does not exist yet, the test-only draft may add the smallest
+signatures and types needed to compile, returning an empty or placeholder
+result with no behavior. Record RED against that commit, and include the stub
+in the test review.
+
 **Wait for a human maintainer to explicitly approve the exact test commit
 before writing product code.** Link the approval in the draft. Reopen review
 for any changed assertion or material change to tests or approved behavior.
