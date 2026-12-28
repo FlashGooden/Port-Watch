@@ -7,9 +7,10 @@ to the task. Run `git status --short --branch` and inspect existing changes,
 including untracked files. Preserve unrelated work.
 
 The Cargo workspace contains one dependency-free library, `portwatch`, using
-Rust 2024 with a minimum Rust version of 1.85. [src/lib.rs](src/lib.rs) is
-empty apart from crate documentation. The macOS monitor, CLI, local MCP server,
-and native UI are planned. There is no executable to start or server to register.
+Rust 2024 with a minimum Rust version of 1.85. [src/lib.rs](src/lib.rs)
+contains crate documentation and an example unit test. The macOS monitor,
+CLI, local MCP server and native UI are planned. There is no executable to
+start or server to register.
 
 ## Before implementing a feature
 
@@ -110,8 +111,10 @@ cargo test --offline --workspace
 When changing formatting or lint rules, also run `sh scripts/test-rust-checks.sh`.
 Keep automatic fixes out of verification commands.
 
-The empty scaffold has zero tests. A successful test run at this stage only
-verifies the harness. Keep the generated `Cargo.lock` under version control.
+Confirm that the example unit and integration tests both run and pass.
+They verify the test setup only. See the [testing guide](docs/testing.md)
+for test locations, fixture conventions and commands to run each example.
+Keep the generated `Cargo.lock` under version control.
 For documentation-only edits, use a checklist to verify paths, commands and
 the final diff. Explain why behavior tests do not apply.
 Report missing tools or dependencies without installing them. Record each
